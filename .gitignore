@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Model checkpoints (too large for GitHub)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pb
+
+# Large data files
+data/wdc/**/*.xlarge
+data/wdc/**/*.large
+data/**/*.xlarge
+data/**/*.large
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Results/images (optional - uncomment if you don't want to track these)
+# *.png
+# *.jpg
+# *.jpeg
+
