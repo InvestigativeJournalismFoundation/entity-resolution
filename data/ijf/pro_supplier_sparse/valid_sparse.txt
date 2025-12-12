@@ -1,0 +1,500 @@
+COL count VAL 1 COL example VAL University of Guelph (Kalishuck) COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 17841.36 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 43753875.33 COL amount_bc VAL 41491901 COL count VAL 140 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 77700 COL count VAL 1 COL example VAL EADS Defence & Security COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1100000 COL amount_bc VAL 1100000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 37696.8 COL count VAL 1 COL example VAL Microsoft Technologies COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 45243.91 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 194177070.2 COL count VAL 27 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 46335103.52 COL count VAL 29 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 14750057 COL amount_bc VAL 14750057 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 501312.46 COL count VAL 145 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 290767 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 509772.09 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Konica Minolta Business Solution s COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 62629680 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 8880.72 COL count VAL 13 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL example VAL Drs Signal Solutions Inc COL lobby_count VAL 3 COL sources VAL fd	0
+COL amount VAL 23547.93 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 920000000 COL count VAL 4 COL example VAL Thales COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 42709.08 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3943.85 COL count VAL 4 COL example VAL Dell Technologies COL lobby_count VAL 2 COL sources VAL fd	0
+COL amount VAL 200000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 216477.5 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 2 COL example VAL Garda Security Group, GP COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 83068 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 32684.25 COL count VAL 4 COL example VAL Brookfield Global Integrated Solution COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 12502.51 COL count VAL 1 COL example VAL UQSUS COL lobby_count VAL 0 COL name VAL UQSUS COL sources VAL fd	0
+COL amount VAL 37975.49 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 6 COL sources VAL mb	0
+COL amount VAL 2153374.74 COL count VAL 3 COL example VAL Golder Associes Innovations Appliques COL lobby_count VAL 0 COL sources VAL fd	COL count VAL 1 COL example VAL Excel Human Resources (o/a Excel HR) COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 57255000 COL amount_bc VAL 57255000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 61742.33 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 77700 COL count VAL 1 COL example VAL EADS Defence & Security COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 264153.4 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 397 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 998121.3 COL count VAL 1 COL example VAL FFG Flensburger Fahrzeugbau Gesellschaft COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 2 COL example VAL Altis Technology COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 18967.3 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 44019809.31 COL amount_bc VAL 38968413.01 COL count VAL 76 COL lobby_count VAL 0 COL sources VAL bc,fd,vi	COL amount VAL 16653.54 COL count VAL 1 COL example VAL Uniscource Technology Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 33384.67 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 130009557.1 COL amount_bc VAL 6552742.7 COL count VAL 90 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 65602 COL count VAL 2 COL example VAL Northern Micro Headquarter COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 56661.56 COL count VAL 223 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 0 COL example VAL Smart Start Inc. COL lobby_count VAL 16 COL name VAL SMART START COL sources VAL ab,bc	COL amount VAL 651501.88 COL count VAL 1 COL example VAL ptero Value COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 36972237.1 COL amount_bc VAL 36244016 COL count VAL 31 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 41680 COL amount_bc VAL 12000 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 24678.01 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3344110 COL count VAL 2 COL example VAL BAE Systems TSS COL lobby_count VAL 0 COL name VAL BAE SYSTEMS TSS COL sources VAL fd	0
+COL amount VAL 450000 COL amount_bc VAL 450000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 24258 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 10315.95 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1176842.69 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -170664571.6 COL amount_bc VAL 90668.04 COL count VAL 234 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 21046.29 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 738011.68 COL count VAL 24 COL example VAL Excel Human Ressources Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 70911.53 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 80804940.42 COL count VAL 34 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 20444.24 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 155621.29 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 5910.28 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 55495.82 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 961701658.4 COL count VAL 455 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 225755431.5 COL count VAL 811 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 262618 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2750502 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 296248 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -5969.01 COL count VAL 13 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 272855113.1 COL amount_bc VAL 271759803 COL count VAL 37 COL lobby_count VAL 68 COL name VAL BAXTER COL sources VAL bc,fd,mb,ns,on	0
+COL amount VAL 323997721.4 COL count VAL 58 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1000000 COL amount_bc VAL 1000000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 7 COL sources VAL qc	COL amount VAL 93442897.65 COL amount_bc VAL 1091676.96 COL count VAL 615 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 115136.7 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 38372141.98 COL count VAL 1098 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 80065.5 COL amount_bc VAL 35233.5 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 1947819.33 COL amount_bc VAL 1786000 COL count VAL 17 COL lobby_count VAL 6 COL sources VAL bc,fd,on	0
+COL amount VAL 11154.07 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 10644.4 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL example VAL Accenture Inc. / Accenture Inc. COL lobby_count VAL 34 COL sources VAL fd	COL amount VAL 949592156.6 COL amount_bc VAL 23014990.97 COL count VAL 2017 COL lobby_count VAL 31 COL sources VAL bc,fd,on,qc	0
+COL amount VAL 9450000 COL count VAL 12 COL example VAL Adirondack Information Mgmt COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 265995209.4 COL count VAL 65 COL lobby_count VAL 71 COL sources VAL fd	0
+COL amount VAL 4710389.16 COL amount_bc VAL 4710389.16 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 256072.96 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Babcocki International Group COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3603511 COL count VAL 27 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 28750 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 100000 COL amount_bc VAL 100000 COL count VAL 1 COL example VAL Karl Stortz COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 4695903.41 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 4 COL example VAL IRVING EQUIPMENT COL lobby_count VAL 0 COL name VAL IRVING EQUIPMENT COL sources VAL fd	0
+COL amount VAL 669100 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 362651.41 COL count VAL 58 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 380754009.8 COL amount_bc VAL 203933172.3 COL count VAL 3956 COL lobby_count VAL 1 COL sources VAL bc,fd,on,vi	COL amount VAL 296160.44 COL count VAL 23 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 18 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 12694.61 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 29000000 COL amount_bc VAL 29000000 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 0 COL count VAL 1 COL example VAL Global Upholstery/total office COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 114500647 COL amount_bc VAL 50000 COL count VAL 3470 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 10488 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 23650278.81 COL amount_bc VAL 8831916.72 COL count VAL 29 COL lobby_count VAL 0 COL sources VAL bc,fd	1
+COL amount VAL 0 COL count VAL 0 COL example VAL Airbus Group COL lobby_count VAL 26 COL sources VAL fd	COL amount VAL 70299 COL amount_bc VAL 70299 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 344805 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 187387.76 COL count VAL 15 COL lobby_count VAL 1 COL sources VAL fd	0
+COL amount VAL 837396042.8 COL amount_bc VAL 111678910.8 COL count VAL 2853 COL lobby_count VAL 58 COL sources VAL bc,fd,qc,vi	COL amount VAL 167262 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 6754211 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 12502.51 COL count VAL 1 COL example VAL UQSUS COL lobby_count VAL 0 COL name VAL UQSUS COL sources VAL fd	0
+COL amount VAL 2636292 COL amount_bc VAL 2636292 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 0 COL count VAL 0 COL example VAL Wcg COL lobby_count VAL 2 COL sources VAL on	0
+COL amount VAL 903484.04 COL amount_bc VAL 250000 COL count VAL 16 COL lobby_count VAL 0 COL name VAL RANSTAD INTERIM COL sources VAL bc,fd	COL amount VAL 244080 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 29900000 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 2 COL name VAL MITSUBISHI TANABE PHARMA COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL world fuel services services COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1259918.5 COL amount_bc VAL 1259918.5 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 31359965.42 COL count VAL 106 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 14552 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 176000 COL amount_bc VAL 176000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 0 COL count VAL 1 COL example VAL Exlipsys Solutions Inc COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL General Dynamics Mission Support COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL imperial oil (esso) Harnois energies inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 60963.5 COL count VAL 2 COL example VAL ADRM-Tec COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 27891206.61 COL amount_bc VAL 27891206.61 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 73602233.89 COL count VAL 21 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 12902.23 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 669100 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1970700 COL count VAL 10 COL example VAL Miller Group Inc COL lobby_count VAL 5 COL sources VAL fd,on,sk	0
+COL amount VAL 29900000 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 6261.7 COL count VAL 1 COL example VAL Advance Business Interior Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 24666 COL count VAL 1 COL example VAL Jeppesen COL lobby_count VAL 0 COL name VAL JEPPESEN COL sources VAL fd	COL amount VAL 77443.7 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1599591.3 COL count VAL 113 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 32062236.4 COL amount_bc VAL 32062236.4 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 2420700.21 COL count VAL 16 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 23865017.54 COL count VAL 35 COL example VAL Thales Digital Solutions COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 25235000 COL amount_bc VAL 25235000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 3609530.75 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 209702302.1 COL count VAL 41 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 50544.6 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 397477 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 288712.25 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Joseph Elie Groupe COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 51652091.4 COL count VAL 1606 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 260080.8 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 80073 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 24 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0.03 COL count VAL 2 COL lobby_count VAL 11 COL sources VAL fd	0
+COL amount VAL 34070.4 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 58259.41 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 73336.2 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 27600000 COL amount_bc VAL 27600000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 662974.59 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 71374362.76 COL count VAL 3 COL example VAL Spartan Bioscience Inc COL lobby_count VAL 20 COL sources VAL fd,mb,nb,on,qc,sk	0
+COL amount VAL 22119098.95 COL count VAL 17 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 67122 COL count VAL 2 COL example VAL MAKWA Resursing Inc COL lobby_count VAL 0 COL name VAL MAKWA RESURSING COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL name VAL URBAN SYSTEMS SURVEY COL sources VAL fd	COL amount VAL 60281.26 COL count VAL 8 COL example VAL Battlefield Equipment COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 628933789 COL count VAL 66 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL example VAL Telus Services Partnership COL lobby_count VAL 4 COL sources VAL on	0
+COL amount VAL 20744439.66 COL amount_bc VAL 8918905 COL count VAL 201 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 83079253.97 COL amount_bc VAL 0 COL count VAL 12 COL lobby_count VAL 41 COL sources VAL bc,fd,on,pe	0
+COL amount VAL 11277.78 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 11248.93 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 261264 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 291848203.7 COL count VAL 1321 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 4785555.37 COL count VAL 14 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 44934427.86 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 10227.63 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 73500 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 9501284.32 COL amount_bc VAL 9792.99 COL count VAL 646 COL lobby_count VAL 0 COL name VAL TENAQUIP COL sources VAL bc,fd	COL amount VAL 43855.45 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 30563.68 COL amount_bc VAL 30563.68 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 10361.13 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 12017.19 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 2817047 COL count VAL 23 COL example VAL Samuel Specialty Metals COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 8880.72 COL count VAL 13 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 14759.11 COL count VAL 15 COL lobby_count VAL 155 COL name VAL ENMAX COL sources VAL ab,fd,on	0
+COL amount VAL 1598001.28 COL count VAL 39 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 32190098.65 COL count VAL 860 COL lobby_count VAL 4 COL sources VAL fd,on	0
+COL amount VAL 0 COL count VAL 0 COL example VAL Glaxo Smith Klein COL lobby_count VAL 2 COL sources VAL on	COL amount VAL 390101.71 COL count VAL 25 COL example VAL Asokan Business Solutions COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 261264 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 0 COL count VAL 0 COL example VAL Saab Kockums Ab / Saab Ab COL lobby_count VAL 1 COL sources VAL fd	COL amount VAL 244170 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 78670480 COL amount_bc VAL 78670480 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 14700 COL count VAL 1 COL example VAL Telus Solutions En Sant COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2304265.54 COL count VAL 60 COL example VAL General Dynamics COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 4694322.6 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 910650 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 24115.56 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 16317 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 77974.05 COL count VAL 1 COL example VAL Nisha Tecnologies Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 459428.22 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 24998.99 COL count VAL 1 COL lobby_count VAL 0 COL name VAL 2 KEYS COL sources VAL fd	0
+COL amount VAL 37400000 COL amount_bc VAL 37400000 COL count VAL 3 COL example VAL Environment 360 Solutions Inc. COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 218612.67 COL amount_bc VAL 80000 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 40293.69 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 61742.33 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 0 COL count VAL 1 COL example VAL Global Upholsetery COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 349382.17 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 38858.44 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 24910 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 10242268.71 COL count VAL 68 COL lobby_count VAL 2 COL sources VAL fd	0
+COL amount VAL 1965228 COL count VAL 10 COL example VAL General Dynamics Santa Barbara Sistemas GmbH COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 14442.81 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 501312.46 COL count VAL 145 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 39651.96 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 117613152.2 COL count VAL 305 COL example VAL Systematix IT Solutions Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 81360 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 290033.41 COL count VAL 6 COL example VAL Excel Human Resource Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3869050 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 5368597248 COL count VAL 58 COL lobby_count VAL 31 COL sources VAL fd,ns,on,qc	COL amount VAL 0 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 346797 COL count VAL 1 COL example VAL Altis Human Resources Inc. and Excel Human Resources Inc., in JV COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 17231605.76 COL amount_bc VAL 17231605.76 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 238651.53 COL count VAL 28 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 23213 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 11062.55 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3248350.29 COL count VAL 25 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 18178 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 86660912.92 COL amount_bc VAL 0 COL count VAL 90 COL lobby_count VAL 129 COL sources VAL ab,bc,fd,on,qc	0
+COL amount VAL 1167549.74 COL amount_bc VAL 1094686.37 COL count VAL 17 COL example VAL Microserve COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 206440 COL amount_bc VAL 206440 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 102675.11 COL count VAL 56 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 35192857.13 COL amount_bc VAL 21198979.5 COL count VAL 35 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 1588562.69 COL count VAL 8 COL lobby_count VAL 1 COL sources VAL fd,on	COL amount VAL 6048263 COL count VAL 11 COL example VAL Ernst & Young Electronic Publishing Services Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 47573.07 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 66275 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 419770.4 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -896600.3 COL count VAL 37 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 223590.52 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 0 COL example VAL Excelleris COL lobby_count VAL 1 COL sources VAL bc	0
+COL amount VAL 298022.06 COL count VAL 24 COL example VAL Zycom Technologies COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 4710389.16 COL amount_bc VAL 4710389.16 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 14081.48 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 2710814.24 COL amount_bc VAL 230214.7 COL count VAL 23 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 205154.31 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 195198019 COL amount_bc VAL 195174219 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 157319.85 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 12100 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 412255.97 COL count VAL 14 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 17784.38 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 7762.5 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -14718 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2750002 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1200273901 COL count VAL 43 COL lobby_count VAL 7 COL sources VAL fd	0
+COL amount VAL 3141686.38 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 132955 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 10444497.88 COL count VAL 420 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 11472.71 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 28550711.42 COL count VAL 383 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 91672.95 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 3 COL example VAL StonesWorks Technologies Inc COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 246150307.4 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3725969 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 20200.84 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 398075068.1 COL amount_bc VAL 3377277.5 COL count VAL 1311 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 41680 COL amount_bc VAL 12000 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 28943.79 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 30800 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3121932169 COL count VAL 312 COL lobby_count VAL 78 COL sources VAL fd	COL amount VAL 130984715.7 COL count VAL 29 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 971482.86 COL count VAL 7 COL example VAL Name: Promaxis Systems Inc COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 269379.4 COL amount_bc VAL 269054 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 10244.27 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 492518.19 COL count VAL 59 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 207400524.9 COL count VAL 246 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 13 COL example VAL Salesforce COL lobby_count VAL 28 COL sources VAL bc,fd,on	0
+COL amount VAL 27734.4 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 674097.29 COL count VAL 37 COL example VAL Zycom COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 51009 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 4539435.53 COL count VAL 92 COL lobby_count VAL 2 COL sources VAL fd,on	1
+COL amount VAL 1614354 COL amount_bc VAL 0 COL count VAL 3 COL example VAL Seaspan Ferries COL lobby_count VAL 3 COL name VAL SEASPAN FERRIES COL sources VAL bc,fd	COL amount VAL 18845000 COL amount_bc VAL 18845000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 59815.41 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 291257.5 COL count VAL 13 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 14442.81 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 151936.05 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1383.64 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 263507116.7 COL amount_bc VAL 28682886.34 COL count VAL 2035 COL lobby_count VAL 5 COL sources VAL bc,fd,on	0
+COL amount VAL 13913659 COL count VAL 1 COL example VAL Pomerleau Inc. (Bedford) COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 142314.03 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 79014.61 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 162105 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1447266492 COL amount_bc VAL 32487615.91 COL count VAL 187 COL lobby_count VAL 30 COL sources VAL bc,fd,on,qc	COL amount VAL 103004.15 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 50876.14 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 70911.53 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 29554.75 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 2962840.15 COL count VAL 28 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 35820.41 COL count VAL 1 COL example VAL VWR, Part of Avantor COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL Zepoli internationl Inc COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3543148574 COL amount_bc VAL 4839463.34 COL count VAL 3209 COL lobby_count VAL 186 COL sources VAL ab,bc,fd,mb,nl,ns,on,qc,sk	COL amount VAL 10111.88 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 4401423.59 COL amount_bc VAL 4389412 COL count VAL 4 COL example VAL Becton Dickinson COL lobby_count VAL 1 COL sources VAL bc,fd,on	COL amount VAL 957564.23 COL count VAL 20 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 756250 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 16179 COL amount_bc VAL 0 COL count VAL 2 COL lobby_count VAL 232 COL sources VAL ab,bc,fd,on	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Warsila COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1100000 COL amount_bc VAL 1100000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 37450 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 10569.48 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 10890 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1757775.7 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2407745 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 29751 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 261114.75 COL count VAL 3 COL example VAL Veritaaq Technology House Inc / Experis COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 1 COL example VAL Suncor Energy Produccts Partnership COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 0 COL count VAL 2 COL example VAL World services canada COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 25000000 COL amount_bc VAL 25000000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 190780130.5 COL count VAL 421 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 21249.15 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3573811340 COL count VAL 151 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 30483.31 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 16237.48 COL count VAL 1 COL example VAL Sysco Atlantic COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 73336.2 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -34856.5 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 3 COL sources VAL on	0
+COL amount VAL 50531054.56 COL count VAL 1581 COL example VAL QMR Staffing Solutions Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 80766.9 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 135600 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 33216.28 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 7762.5 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL ARI Financial Ss Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2750002 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -11964.04 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 392839.79 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 96705.4 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 2 COL example VAL MacEwan Petroleum Inc. COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 12317 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 3 COL example VAL Konica Minolta Bussiness Solutions COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 16611 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 26855084.12 COL amount_bc VAL 17727498.79 COL count VAL 31 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 1069515.67 COL count VAL 186 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL Dynacare Workplace COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1240850 COL count VAL 1 COL example VAL saab.ab COL lobby_count VAL 0 COL name VAL SAABAB COL sources VAL fd	COL amount VAL 0 COL count VAL 3 COL example VAL Konica-Minolta Business COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 376671998.9 COL count VAL 105 COL lobby_count VAL 1 COL sources VAL fd	COL amount VAL 1215781907 COL amount_bc VAL 463100000 COL count VAL 125 COL lobby_count VAL 290 COL sources VAL ab,bc,fd,mb,nb,nl,ns,on,pe,qc,sk	0
+COL amount VAL 126900 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 23 COL sources VAL fd	0
+COL amount VAL 43953183.33 COL count VAL 1 COL example VAL Textron COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 49634.66 COL count VAL 2 COL example VAL Global Upholstry c/o Upper canada COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 27830.17 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 30140 COL count VAL 7 COL example VAL Fast Foward French COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 248761.64 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 76782.68 COL count VAL 26 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -59213.76 COL count VAL 16 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 12842419.02 COL amount_bc VAL 3722594.48 COL count VAL 16 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 22406 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 419265.46 COL count VAL 4 COL example VAL ARTemps Personnel Services Inc COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 971759.01 COL count VAL 23 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 244677424.9 COL amount_bc VAL 0 COL count VAL 131 COL lobby_count VAL 19 COL sources VAL bc,fd,on	0
+COL amount VAL 306950279 COL count VAL 136 COL lobby_count VAL 19 COL sources VAL fd,on	COL amount VAL 22880 COL count VAL 1 COL lobby_count VAL 0 COL name VAL DRS RSTA COL sources VAL fd	1
+COL amount VAL 23499.24 COL count VAL 1 COL example VAL aon uk ltd COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 180583541 COL count VAL 518 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL name VAL VV009 UNITED STATES DEPARTMENT ARMY COL sources VAL fd	COL amount VAL 10084958.88 COL amount_bc VAL 10084958.88 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 70049639.82 COL amount_bc VAL 12119404 COL count VAL 51 COL example VAL Fraser River Pile & Dredge (GP) Inc. COL lobby_count VAL 11 COL sources VAL bc,fd	COL amount VAL 6130871.63 COL count VAL 60 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 10221.48 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 328596049.3 COL amount_bc VAL 42678011 COL count VAL 782 COL lobby_count VAL 11 COL sources VAL bc,fd,on	0
+COL amount VAL 67937.86 COL count VAL 11 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 12279.39 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 78703120.42 COL count VAL 940 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 20350628.01 COL count VAL 106 COL example VAL SYSTEMATIX COL lobby_count VAL 0 COL name VAL SYSTEMATIX COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL AWS Services COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 5114433.13 COL amount_bc VAL 1492251.22 COL count VAL 54 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 51111.81 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 2758970.13 COL count VAL 23 COL example VAL Promaxis System Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 25000 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 26855084.12 COL amount_bc VAL 17727498.79 COL count VAL 31 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 17687.89 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 308000 COL amount_bc VAL 308000 COL count VAL 1 COL example VAL Johnson and Johnson Products (Div. of Johnson and Johnson Inc.) COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 10 COL sources VAL fd	COL amount VAL 4744202.91 COL count VAL 46 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL example VAL Aecom / Aecom COL lobby_count VAL 4 COL sources VAL fd	COL amount VAL 1432219.58 COL count VAL 32 COL example VAL Altis COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 269989.44 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 77883850.75 COL amount_bc VAL 1065500.76 COL count VAL 2051 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 6130871.63 COL count VAL 60 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 28952 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL count VAL 1 COL example VAL Excel Human Resources inc. (operating as excelITR) COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 48345478.02 COL count VAL 17 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 999310.33 COL count VAL 54 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 20747080.2 COL amount_bc VAL 20747080.2 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 348648.61 COL count VAL 21 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 59899.23 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 10423010.79 COL count VAL 11 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 13533 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1196455.03 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL example VAL Aecom / Aecom COL lobby_count VAL 4 COL sources VAL fd	COL amount VAL 10405.41 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 3 COL example VAL Acklands Grainder Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 43447.35 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 24529.16 COL count VAL 3 COL example VAL Nisha Techonolgies COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 2364257.53 COL count VAL 43 COL example VAL Gartner COL lobby_count VAL 7 COL name VAL GARTNER COL sources VAL fd,on,sk	0
+COL amount VAL 10795000 COL amount_bc VAL 10795000 COL count VAL 1 COL example VAL Horton Ventures Inc. (45-ES) COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 0 COL count VAL 1 COL example VAL Joseph Elie Groupe COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 113374954.9 COL amount_bc VAL 113374954.9 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 51652091.4 COL count VAL 1606 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 61273498 COL amount_bc VAL 61273498 COL count VAL 11 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 3398571.59 COL count VAL 37 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 197656.65 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 751334.17 COL count VAL 7 COL example VAL TEAM IT/NET COL lobby_count VAL 0 COL name VAL TEAM ITNET COL sources VAL fd	0
+COL amount VAL 109115.62 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 9983064.42 COL count VAL 36 COL example VAL Airbus Defence And Space COL lobby_count VAL 24 COL sources VAL fd	0
+COL amount VAL 11710 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 553700 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Peerless Garnmets COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 4675118.95 COL amount_bc VAL 4434052.24 COL count VAL 52 COL lobby_count VAL 2 COL sources VAL bc,fd,vi	0
+COL amount VAL 2962840.15 COL count VAL 28 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 521082.56 COL count VAL 3 COL example VAL Adirondack Information Management in Joint venture with The AIM Group COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 705464.3 COL count VAL 9 COL example VAL Rogers AT&T COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 24999.99 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3100000 COL amount_bc VAL 3100000 COL count VAL 1 COL example VAL Dloitte Inc. COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Fournier, Gersovitz, Moss, Drolet & Associés Architectes COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 44650.8 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3452565.46 COL count VAL 1 COL example VAL MAKWA & TPG IN JV COL lobby_count VAL 0 COL name VAL MAKWA TPG IN JV COL sources VAL fd	COL amount VAL 332330 COL count VAL 4 COL example VAL Thales Norway AS COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 1 COL example VAL Urban Matters COL lobby_count VAL 0 COL name VAL URBAN MATTERS COL sources VAL bc	COL amount VAL 328982 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Ausenco Sustainability Ince COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 58162839.94 COL amount_bc VAL 1633020.03 COL count VAL 253 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 13463495.23 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 249239 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Worls Fuels COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3966173.43 COL count VAL 29 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 20193864.86 COL amount_bc VAL 4960295 COL count VAL 258 COL lobby_count VAL 32 COL sources VAL bc,fd,mb,ns,on,qc	COL amount VAL 11343007.21 COL count VAL 34 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 58265.62 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 2 COL example VAL Global Fourniture Group COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 689877.08 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 11116545.67 COL amount_bc VAL 11116545.67 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 864327.27 COL count VAL 53 COL lobby_count VAL 9 COL sources VAL fd,on	COL amount VAL 998121.3 COL count VAL 1 COL example VAL FFG Flensburger Fahrzeugbau Gesellschaft COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 29175278.41 COL count VAL 24 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 9366678.37 COL count VAL 55 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 33854.8 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 89221.32 COL count VAL 7 COL example VAL Bombardier Rec. Prod.Inc COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 14759.11 COL count VAL 15 COL lobby_count VAL 155 COL name VAL ENMAX COL sources VAL ab,fd,on	COL amount VAL 1621902708 COL count VAL 174 COL lobby_count VAL 8 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 23 COL sources VAL fd	COL amount VAL 226000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 20429908.28 COL amount_bc VAL 7786684.5 COL count VAL 166 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 13588056.94 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL name VAL RANDSTAD INTERIM RANDSTAD COL sources VAL fd	COL amount VAL 136458.42 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 292784 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 310004.2 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 1 COL sources VAL ns	COL amount VAL 0 COL count VAL 0 COL example VAL Saab Kockums Ab / Saab Ab COL lobby_count VAL 1 COL sources VAL fd	0
+COL amount VAL 3141686.38 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 90875.87 COL count VAL 6 COL example VAL Maxxam Analytic COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 967536.39 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 505863730.9 COL amount_bc VAL 3223479 COL count VAL 1416 COL lobby_count VAL 1 COL sources VAL bc,fd,on	0
+COL amount VAL 35000000 COL amount_bc VAL 35000000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 30487 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 296166 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -81241.49 COL count VAL 146 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 10508 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 210000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 48345478.02 COL count VAL 17 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -14718 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -351488.36 COL count VAL 20 COL lobby_count VAL 0 COL name VAL 1025178RANDSTAD INTERIM COL sources VAL fd	COL amount VAL 119975 COL amount_bc VAL 119975 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 10261.22 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL name VAL VV009 UNITED STATES DEPARTMENT ARMY COL sources VAL fd	0
+COL amount VAL 25050.8 COL count VAL 3 COL example VAL Bell Wireless COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 15790.29 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 811693.05 COL count VAL 1 COL lobby_count VAL 32 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL teanaquip COL lobby_count VAL 0 COL name VAL TEANAQUIP COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -85112.85 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 67908.97 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 30600000 COL amount_bc VAL 30600000 COL count VAL 1 COL example VAL Versett Inc. dba Domain7 Solutions COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 4977310.85 COL amount_bc VAL 4000000 COL count VAL 65 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 339000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 168422489.7 COL amount_bc VAL 168405000 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 0 COL count VAL 1 COL example VAL Felix Technoligy inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 298022.06 COL count VAL 24 COL example VAL Zycom Technologies COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 575128 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 244080 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 102453844.8 COL count VAL 1650 COL lobby_count VAL 0 COL name VAL ITEX COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL BluMetric Envirnomental Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 43425739.59 COL amount_bc VAL 43425739.59 COL count VAL 11 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 46782 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL General Dynamics Produits de Defense et Systemes Tactiques COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 2 COL example VAL Wood COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 395045.42 COL count VAL 24 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 22369524.3 COL count VAL 110 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 242500 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 0 COL lobby_count VAL 23 COL sources VAL ab,bc,fd,nl,ns,pe	COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL name VAL RANDSTAD INTERIM RANDSTAD COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL wordl fuel service COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 28852021.6 COL amount_bc VAL 28852021.6 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 155820 COL amount_bc VAL 155820 COL count VAL 1 COL example VAL Summit Brooke COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 949200 COL count VAL 1 COL example VAL Emerion Group COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -10066.52 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 949592156.6 COL amount_bc VAL 23014990.97 COL count VAL 2017 COL lobby_count VAL 31 COL sources VAL bc,fd,on,qc	0
+COL amount VAL 4993010 COL amount_bc VAL 4993010 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 19825000 COL amount_bc VAL 19825000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 6048263 COL count VAL 11 COL example VAL Ernst & Young Electronic Publishing Services Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 11835 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL example VAL Tru Simulation+Training Inc. COL lobby_count VAL 2 COL sources VAL fd	COL amount VAL 35620690 COL amount_bc VAL 35620690 COL count VAL 23 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 0 COL example VAL Smart Start Inc. COL lobby_count VAL 16 COL name VAL SMART START COL sources VAL ab,bc	COL amount VAL 22686299.13 COL amount_bc VAL 22686299.13 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 10118873.51 COL count VAL 54 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 8086647.79 COL count VAL 14 COL lobby_count VAL 0 COL name VAL GREEN TIMBERS PARTNERSHIP COL sources VAL fd	0
+COL amount VAL 11200 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 399975 COL amount_bc VAL 399975 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 63692652.69 COL count VAL 25 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 1 COL sources VAL ns	0
+COL amount VAL 239435.2 COL count VAL 38 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 19607.27 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 38556740.28 COL amount_bc VAL 10735195.95 COL count VAL 649 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 129548 COL count VAL 86 COL example VAL AEGfuels COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 35478702.84 COL count VAL 67 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 79191200 COL amount_bc VAL 79191200 COL count VAL 2 COL example VAL Amadeus Airport IT Americas Inc COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 21400 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1978310.94 COL count VAL 743 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Acklangs Grainger COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 22880 COL count VAL 1 COL lobby_count VAL 0 COL name VAL DRS RSTA COL sources VAL fd	0
+COL amount VAL 1447753.04 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 74698817.64 COL amount_bc VAL 3574323 COL count VAL 36 COL lobby_count VAL 0 COL sources VAL bc,fd,vi	0
+COL amount VAL 28852021.6 COL amount_bc VAL 28852021.6 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 24840 COL count VAL 1 COL example VAL Konication Minolta Business Solutions COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Gartner Executive COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 2 COL example VAL Suncor Engery Products COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2470507.03 COL count VAL 14 COL example VAL WMWARE COL lobby_count VAL 0 COL name VAL WMWARE COL sources VAL fd	COL amount VAL 60115.8 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3847090.15 COL count VAL 94 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 14084.83 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 205154.31 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 830485 COL amount_bc VAL 830485 COL count VAL 4 COL example VAL MIM Software Inc COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 19321.19 COL count VAL 19 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL teanaquip COL lobby_count VAL 0 COL name VAL TEANAQUIP COL sources VAL fd	0
+COL amount VAL 44019809.31 COL amount_bc VAL 38968413.01 COL count VAL 76 COL lobby_count VAL 0 COL sources VAL bc,fd,vi	COL amount VAL 800000 COL amount_bc VAL 800000 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 171262.5 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 63294.2 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 14004288.95 COL amount_bc VAL 14004288.95 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 5132442.68 COL count VAL 125 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 11088397.34 COL count VAL 99 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1217958 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 4553629.99 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 65341.75 COL count VAL 2 COL example VAL Adirondack COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 214422024 COL count VAL 84 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3037950 COL count VAL 13 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 4020619.49 COL count VAL 39 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 65424.75 COL count VAL 3 COL example VAL Exel Human Resources COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 23547.93 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 27754162.5 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 281063.68 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 21045982.82 COL count VAL 124 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 5315440134 COL count VAL 64 COL lobby_count VAL 12 COL sources VAL fd	COL amount VAL 334015552.4 COL count VAL 1608 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 25050.8 COL count VAL 3 COL example VAL Bell Wireless COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 13136.29 COL count VAL 1 COL example VAL Dalian Entreprise Inc COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 152705.94 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 5084510.31 COL count VAL 7 COL lobby_count VAL 3 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL teanaquip COL lobby_count VAL 0 COL name VAL TEANAQUIP COL sources VAL fd	COL amount VAL 57285538.48 COL count VAL 78 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1980.42 COL count VAL 32 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 87382521.13 COL count VAL 616 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 20640.54 COL count VAL 2 COL example VAL BAE SYSTEM COL lobby_count VAL 0 COL name VAL BAE SYSTEM COL sources VAL fd	COL amount VAL 389036.2 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 78557.14 COL count VAL 7 COL example VAL Telus Quebec COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 49498.9 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 55929.11 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL world fuel services services COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 30993.08 COL count VAL 4 COL example VAL Makawa Resourcing Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 350584.32 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 106252000 COL amount_bc VAL 106252000 COL count VAL 3 COL lobby_count VAL 109 COL sources VAL ab,bc,fd,mb,ns,on	COL amount VAL 0 COL count VAL 2 COL example VAL correctional svcs canada COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 81781065.14 COL count VAL 14 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 140327.86 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 705464.3 COL count VAL 9 COL example VAL Rogers AT&T COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 131982.36 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 248534.19 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 84779537.67 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 118980.32 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 279077874.5 COL amount_bc VAL 13441595.64 COL count VAL 177 COL lobby_count VAL 20 COL sources VAL bc,fd,mb,nb,sk	0
+COL amount VAL 8518793.19 COL count VAL 13 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 0 COL example VAL Excelleris COL lobby_count VAL 1 COL sources VAL bc	0
+COL amount VAL 212570.04 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 288201.56 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1965228 COL count VAL 10 COL example VAL General Dynamics Santa Barbara Sistemas GmbH COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 330203.71 COL count VAL 5 COL example VAL 1032998 S.I. SYSTEMS COL lobby_count VAL 0 COL name VAL 1032998 SI SYSTEMS COL sources VAL fd	0
+COL amount VAL 871973.65 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 106252000 COL amount_bc VAL 106252000 COL count VAL 3 COL lobby_count VAL 109 COL sources VAL ab,bc,fd,mb,ns,on	0
+COL amount VAL 348490.04 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 292111 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2012135.72 COL count VAL 14 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 289786576.3 COL count VAL 10 COL example VAL Navistar Defense COL lobby_count VAL 10 COL name VAL NAVISTAR DEFENSE COL sources VAL fd	0
+COL amount VAL 62160 COL amount_bc VAL 62160 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 289098.09 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 787799.08 COL count VAL 25 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 70460 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1068641.58 COL count VAL 37 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 736575.34 COL count VAL 11 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 12500000 COL amount_bc VAL 12500000 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 3185026.1 COL count VAL 139 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 53068 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL example VAL Astrazeneca COL lobby_count VAL 7 COL sources VAL on	0
+COL amount VAL 18912687.7 COL amount_bc VAL 18912687.7 COL count VAL 18 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 118574416.3 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 34 COL sources VAL fd	COL amount VAL 1447753.04 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 68208225.79 COL amount_bc VAL 3149681.05 COL count VAL 814 COL lobby_count VAL 0 COL name VAL WATERS COL sources VAL bc,fd	COL amount VAL 0 COL count VAL 15 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 14114 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 2000000 COL count VAL 1 COL example VAL Tiree Facility Solutions Inc. and MHPM Project Manager Inc. in Joint Venture COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 16569.03 COL count VAL 1 COL lobby_count VAL 0 COL name VAL UQUSUQ COL sources VAL fd	COL amount VAL 8697141.1 COL count VAL 59 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 4100368.37 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 195198019 COL amount_bc VAL 195174219 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Bombardier MAT inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 956253.83 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 751334.17 COL count VAL 7 COL example VAL TEAM IT/NET COL lobby_count VAL 0 COL name VAL TEAM ITNET COL sources VAL fd	COL amount VAL 12972703.78 COL count VAL 368 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -152546.67 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1931153.16 COL amount_bc VAL 0 COL count VAL 2 COL lobby_count VAL 27 COL sources VAL bc,fd	COL amount VAL 2551566.81 COL count VAL 13 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 18570.42 COL count VAL 1 COL example VAL Dell Marketing COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -65707.5 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -607431.38 COL count VAL 16 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 88193 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 6650087.51 COL amount_bc VAL 6650087.51 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 27 COL sources VAL fd	0
+COL amount VAL 10827 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 32445 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 104505929.2 COL count VAL 10 COL example VAL ADGA Group COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 17 COL example VAL Harnois Énergies Inc. (o/a Harnois Groupe Pétrolier) COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL VMWarre COL lobby_count VAL 0 COL name VAL VMWARRE COL sources VAL fd	COL amount VAL 17122.52 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 186900 COL amount_bc VAL 186900 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 0 COL count VAL 0 COL example VAL Telus Services Partnership COL lobby_count VAL 4 COL sources VAL on	0
+COL amount VAL 681153.93 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 43884558.85 COL amount_bc VAL 19958192.76 COL count VAL 582 COL lobby_count VAL 0 COL sources VAL bc,fd,vi	0
+COL amount VAL 24640579.69 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 180583541 COL count VAL 518 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2894689.62 COL amount_bc VAL 460783.45 COL count VAL 154 COL example VAL Konica Minolta COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 23698.61 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 0 COL lobby_count VAL 11 COL sources VAL bc,fd	COL amount VAL 4632875.78 COL count VAL 39 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL NTTData Sierra Systems COL lobby_count VAL 0 COL name VAL NTTDATA SIERRA SYSTEMS COL sources VAL fd	COL amount VAL 11343007.21 COL count VAL 34 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 14420741.49 COL count VAL 327 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 41027.48 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 13026 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 168000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 97316200.81 COL count VAL 384 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 342014 COL count VAL 11 COL example VAL Kent Building Supplies - Fredericton COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 65775.04 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 14084.83 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Affinity Staffing Inc. dba Affinity Group COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 23539 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 116738 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 30450 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 47928.8 COL amount_bc VAL 47928.8 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 4993010 COL amount_bc VAL 4993010 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 24666 COL count VAL 1 COL example VAL Jeppesen COL lobby_count VAL 0 COL name VAL JEPPESEN COL sources VAL fd	COL amount VAL 487105.69 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 22333069 COL amount_bc VAL 22333069 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 0 COL count VAL 1 COL example VAL Bayshore Medical Personnel COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -531063.27 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 152698.45 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 10816 COL count VAL 1 COL example VAL SaskTel International COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 10300000 COL amount_bc VAL 10300000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 961549.99 COL amount_bc VAL 520000 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 54881381.47 COL amount_bc VAL 54881381.47 COL count VAL 15 COL lobby_count VAL 3 COL sources VAL bc,fd	0
+COL amount VAL 1148240 COL count VAL 20 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 200000 COL amount_bc VAL 200000 COL count VAL 2 COL example VAL Randstad Technologies COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 349669.56 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 30649.52 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1473495 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 251121166.2 COL amount_bc VAL 1426040 COL count VAL 11 COL lobby_count VAL 18 COL sources VAL bc,fd	0
+COL amount VAL 89174.9 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 16810.81 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 32300000 COL amount_bc VAL 32300000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 1335548.78 COL count VAL 18 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 119700000 COL amount_bc VAL 119700000 COL count VAL 6 COL lobby_count VAL 151 COL sources VAL ab,bc,fd,mb,nb,nl,ns,on,qc,sk	COL amount VAL 20684696.13 COL count VAL 112 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 96170.94 COL count VAL 8 COL lobby_count VAL 0 COL name VAL FINNING COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL Stantec Ingenieurburo GmbH COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2058889 COL count VAL 14 COL example VAL Associated Engineering (Edmonton) COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 80187542.97 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 9472455.77 COL count VAL 35 COL example VAL Adirondack Information Management I COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 174117 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 13000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 260080.8 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 8 COL sources VAL on	COL amount VAL 864327.27 COL count VAL 53 COL lobby_count VAL 9 COL sources VAL fd,on	0
+COL amount VAL 27830.17 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -2940329.13 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 670944 COL amount_bc VAL 670944 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 1758125515 COL count VAL 287 COL lobby_count VAL 139 COL sources VAL fd,qc	0
+COL amount VAL 15180 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 95845 COL count VAL 1 COL example VAL Emergis Inc. COL lobby_count VAL 3 COL name VAL EMERGIS COL sources VAL fd,on	0
+COL amount VAL 13100000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 73068.24 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 70662613.16 COL amount_bc VAL 0 COL count VAL 46 COL lobby_count VAL 30 COL sources VAL bc,fd,mb,nb,on,sk	COL amount VAL 4763392 COL amount_bc VAL 4751251 COL count VAL 3 COL lobby_count VAL 2 COL sources VAL bc,fd,on	0
+COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 0 COL example VAL Excelleris COL lobby_count VAL 1 COL sources VAL bc	COL amount VAL 297442951.3 COL count VAL 4356 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 339000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 419770.4 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 33280544.18 COL count VAL 18 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 27891206.61 COL amount_bc VAL 27891206.61 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 491427442.4 COL count VAL 314 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 16179 COL amount_bc VAL 0 COL count VAL 2 COL lobby_count VAL 232 COL sources VAL ab,bc,fd,on	0
+COL amount VAL 2000000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 92194.44 COL count VAL 3 COL example VAL Promaxis Syatems Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 16803.64 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 154974696.2 COL amount_bc VAL 10131766.5 COL count VAL 292 COL lobby_count VAL 1 COL sources VAL bc,fd,yt	0
+COL amount VAL 90000000 COL amount_bc VAL 90000000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 8415600.94 COL count VAL 510 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 6875014.93 COL count VAL 59 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 195420 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 30751529.14 COL amount_bc VAL 16809041.01 COL count VAL 15 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 14004288.95 COL amount_bc VAL 14004288.95 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 1080769.21 COL count VAL 16 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 43264.2 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 38478.2 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1152322 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 244170 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1954433.88 COL count VAL 67 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 121037904.5 COL amount_bc VAL 4100124.84 COL count VAL 493 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 113374954.9 COL amount_bc VAL 113374954.9 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 80065.5 COL amount_bc VAL 35233.5 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 389850 COL count VAL 2 COL lobby_count VAL 0 COL name VAL IRVING EQUIPMENT EQUIPEMENT IRVING COL sources VAL fd	0
+COL amount VAL 10470 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL example VAL Suncor Energy Inc. / Suncor Énergie Inc. COL lobby_count VAL 108 COL sources VAL fd	0
+COL amount VAL 463250 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 308808.77 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 4785555.37 COL count VAL 14 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 2154531.6 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 32707243.8 COL amount_bc VAL 1090000 COL count VAL 15 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 0 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 49178.59 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 2261509.62 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 21144272.11 COL count VAL 144 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 262077182.7 COL count VAL 73 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3527667 COL amount_bc VAL 3527667 COL count VAL 1 COL lobby_count VAL 1 COL sources VAL bc	COL amount VAL 228960217.2 COL count VAL 292 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 23301.05 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 285203.67 COL count VAL 2 COL example VAL Altis Human Ressouces COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 209052048.1 COL count VAL 8 COL lobby_count VAL 26 COL sources VAL fd	COL amount VAL 791653 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 4539435.53 COL count VAL 92 COL lobby_count VAL 2 COL sources VAL fd,on	COL amount VAL 0 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 192100 COL count VAL 1 COL example VAL Promaxis Sustems Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 871089.72 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 47573.07 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 245273.86 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 19295898 COL amount_bc VAL 56250 COL count VAL 549 COL lobby_count VAL 5 COL sources VAL bc,fd,on	COL amount VAL 0 COL count VAL 3 COL example VAL Executive flight center fuel services COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 94396.83 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 3 COL example VAL AWS COL lobby_count VAL 0 COL name VAL AWS COL sources VAL fd	0
+COL amount VAL 10269028.88 COL count VAL 174 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 260091.43 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 314518.17 COL count VAL 28 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 10096401.81 COL amount_bc VAL 1741532.28 COL count VAL 78 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 2660634.19 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 36575.7 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 19320.53 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 4675118.95 COL amount_bc VAL 4434052.24 COL count VAL 52 COL lobby_count VAL 2 COL sources VAL bc,fd,vi	0
+COL amount VAL 190000 COL amount_bc VAL 190000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 17122.52 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 397 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 47133937.94 COL count VAL 11 COL example VAL Pomerleau Inc. (Darmouth) COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 39500000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 591286.07 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 398068594.9 COL count VAL 16 COL lobby_count VAL 6 COL sources VAL fd	COL amount VAL 11746.35 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Unital Rental COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 18250084.11 COL count VAL 15 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 11309.7 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 19404285.26 COL count VAL 339 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 2551372.64 COL count VAL 86 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL example VAL Ellisdon / Ellisdon COL lobby_count VAL 1 COL sources VAL fd	0
+COL amount VAL 75931.69 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 130009557.1 COL amount_bc VAL 6552742.7 COL count VAL 90 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 80951 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 547294.35 COL count VAL 20 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 348490.04 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 65000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL -25067.7 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1104762.68 COL count VAL 41 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 108891664 COL amount_bc VAL 108891664 COL count VAL 2 COL example VAL WaterBridge Ferries Inc. COL lobby_count VAL 0 COL name VAL WATERBRIDGE FERRIES COL sources VAL bc	COL amount VAL 0 COL count VAL 0 COL example VAL Boehringer-Ingleheim COL lobby_count VAL 1 COL sources VAL mb	0
+COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 20744439.66 COL amount_bc VAL 8918905 COL count VAL 201 COL lobby_count VAL 0 COL sources VAL bc,fd	1
+COL amount VAL 233291 COL count VAL 8 COL example VAL IMP Solutions - Nova Scotia COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 64959.5 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 2 COL example VAL Stoneworkds Technologies COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 27961.9 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1381483 COL amount_bc VAL 1381483 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 459946867.3 COL amount_bc VAL 99986854.67 COL count VAL 749 COL lobby_count VAL 90 COL sources VAL ab,bc,fd,ns,on,qc	0
+COL amount VAL 129548 COL count VAL 86 COL example VAL AEGfuels COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 80951 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 88193 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 4993010 COL amount_bc VAL 4993010 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 25482.63 COL count VAL 2 COL example VAL Artemp Staffing COL lobby_count VAL 0 COL name VAL ARTEMP STAFFING COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL example VAL Drs Sustainment Systems, Inc. COL lobby_count VAL 6 COL name VAL DRS SUSTAINMENT SYSTEMS COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL General Dynamics Produits de Defense et Systemes Tactiques COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 20352 COL count VAL 1 COL example VAL QMR Stafffing Solutions Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL example VAL Kpmg Financilal Advisory Services COL lobby_count VAL 1 COL sources VAL on	COL amount VAL 19397.37 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 60389542.28 COL amount_bc VAL 60341656.2 COL count VAL 117 COL example VAL Sudden Technologies COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 39652.84 COL count VAL 2 COL example VAL Hewlett Packard c/o Microage COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 294703746.8 COL count VAL 44 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL Global Upholstery/total office COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 40000000 COL amount_bc VAL 40000000 COL count VAL 1 COL lobby_count VAL 3 COL sources VAL bc,nb,ns,pe	COL amount VAL 0 COL count VAL 1 COL example VAL Simex Dfence Inc COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 102840 COL amount_bc VAL 102840 COL count VAL 1 COL example VAL part of Thermo Fisher Scientific COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 1589653 COL amount_bc VAL 1589653 COL count VAL 4 COL example VAL Domain7 Solutions Inc. COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 5721314.08 COL count VAL 24 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 16238.6 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 26000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 17025.75 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 76734 COL count VAL 4 COL example VAL ADRM Tec and Randstad Interim COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 140327.86 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 797801 COL count VAL 6 COL lobby_count VAL 17 COL sources VAL fd	COL count VAL 1 COL example VAL iPSS Inc. and Dynatrace Inc. as a Joint Venture COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 63692652.69 COL count VAL 25 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 4049887698 COL count VAL 1079 COL lobby_count VAL 19 COL sources VAL fd	0
+COL amount VAL 1407338.16 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 1 COL example VAL Pomerleau Bessac Infrastructure COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 487756.9 COL count VAL 14 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 591616 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3271959.02 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 41513758.43 COL count VAL 56 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 38286.93 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 50531054.56 COL count VAL 1581 COL example VAL QMR Staffing Solutions Inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 69300 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL WEATHEREVEN COL lobby_count VAL 0 COL name VAL WEATHEREVEN COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 3 COL example VAL Executive flight center fuel services COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 23770.57 COL count VAL 2 COL example VAL Produit Praxair COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 13109.49 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3544852.01 COL amount_bc VAL 3544852.01 COL count VAL 4 COL example VAL ABB Enterprise Software Inc. COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 478952.37 COL count VAL 39 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1059822.89 COL count VAL 47 COL lobby_count VAL 2 COL sources VAL fd,on	0
+COL amount VAL 28550711.42 COL count VAL 383 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 28854.97 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 218960.28 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 202993.2 COL count VAL 1 COL example VAL Altis Recruitment & Technology Inc. o/a Excel ITR COL lobby_count VAL 0 COL sources VAL fd	1
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL name VAL RANDSTAD INTERIM RANDSTAD COL sources VAL fd	COL amount VAL 292835 COL count VAL 15 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3060000 COL count VAL 9 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 61222194.05 COL amount_bc VAL 60997434.5 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 24629358.61 COL amount_bc VAL 17500 COL count VAL 184 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 24955222.04 COL amount_bc VAL 6677919.74 COL count VAL 432 COL lobby_count VAL 64 COL sources VAL bc,fd	0
+COL amount VAL 1101874.1 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -28558190 COL count VAL 135 COL lobby_count VAL 0 COL name VAL 2KEYS COL sources VAL fd	0
+COL amount VAL 46000 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 43660 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 37450 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL wordl fuel service COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL BUERAU VERITAS COL lobby_count VAL 0 COL name VAL BUERAU VERITAS COL sources VAL fd	COL amount VAL 245272.05 COL count VAL 21 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 65804.48 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL -97064.4 COL count VAL 8 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 22507.34 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 76135 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 61345 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 55205.25 COL count VAL 1 COL example VAL ThermoFisher COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 342014 COL count VAL 11 COL example VAL Kent Building Supplies - Fredericton COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 86584 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Babcock International Group Marine and Technology Devision COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 35974.68 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 31027 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 12 COL sources VAL fd	0
+COL amount VAL 0 COL amount_bc VAL 0 COL count VAL 0 COL lobby_count VAL 15 COL sources VAL bc,fd	COL amount VAL 0 COL count VAL 1 COL example VAL United States Air Force COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 44650.8 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 65787546.35 COL count VAL 338 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 8013878.33 COL count VAL 52 COL example VAL IBISKA COL lobby_count VAL 0 COL name VAL IBISKA COL sources VAL fd	COL amount VAL 41430.48 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 114500647 COL amount_bc VAL 50000 COL count VAL 3470 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 51000000 COL amount_bc VAL 51000000 COL count VAL 8 COL lobby_count VAL 0 COL name VAL AFFINITY STAFFING COL sources VAL bc,fd	0
+COL amount VAL 41620232.05 COL amount_bc VAL 23100000 COL count VAL 61 COL lobby_count VAL 0 COL sources VAL bc,fd	COL amount VAL 10500.53 COL count VAL 1 COL example VAL WorkDynamics Technologie Inc COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 395045.42 COL count VAL 24 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 935060.99 COL count VAL 20 COL example VAL Tetra Tech QB inc. COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 265995209.4 COL count VAL 65 COL lobby_count VAL 71 COL sources VAL fd	COL amount VAL 1594272.14 COL amount_bc VAL 1496225 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL bc,fd	0
+COL amount VAL 31371.06 COL count VAL 2 COL example VAL Bell Textron Inc. COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL Bluewave Engery COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL example VAL Medisys Health Group Inc. / Groupe Sante Medisys Inc. COL lobby_count VAL 9 COL sources VAL fd	COL amount VAL 208863.55 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 88637475.43 COL count VAL 34 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1462223.39 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1781021 COL count VAL 5 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 5499.72 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL United States Navy COL lobby_count VAL 0 COL name VAL UNITED STATES NAVY COL sources VAL fd	COL amount VAL 28360000 COL amount_bc VAL 28360000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 40167.75 COL count VAL 1 COL example VAL 3M COL lobby_count VAL 0 COL name VAL 3M COL sources VAL fd	COL amount VAL 26404603.2 COL count VAL 53 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 157319.85 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 29833.32 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1562101.36 COL count VAL 4 COL lobby_count VAL 3 COL sources VAL fd,on	COL amount VAL 1567240.85 COL count VAL 105 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 36540 COL count VAL 1 COL example VAL Team TPG COL lobby_count VAL 0 COL name VAL TEAM TPG COL sources VAL fd	COL amount VAL 0 COL count VAL 1 COL example VAL General Dynamic COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 10 COL sources VAL fd	COL amount VAL 11343007.21 COL count VAL 34 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 5442499.3 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 74413 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 3068174.46 COL count VAL 75 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 423584.69 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 171431.66 COL count VAL 38 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 189000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 971759.01 COL count VAL 23 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 44343 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 78657 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 24998 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 42000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 86088842.21 COL amount_bc VAL 17211527.5 COL count VAL 174 COL lobby_count VAL 3 COL sources VAL bc,fd,ns,pe	0
+COL amount VAL 18490000 COL amount_bc VAL 18490000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	COL amount VAL 17122.52 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 13839 COL count VAL 8 COL example VAL ARI Financial Services Inc.T46163 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 18845000 COL amount_bc VAL 18845000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 14630009.43 COL count VAL 11 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 4178066.61 COL count VAL 11 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 749951.62 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 930216 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 15372.32 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 139640 COL amount_bc VAL 139640 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 771999.05 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 336400.8 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 6319633.52 COL count VAL 6 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 200000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 495429.32 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 97351.42 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 20610753 COL count VAL 3 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 88021520.06 COL count VAL 46 COL example VAL Bombardier Inc. Mass Transit Division COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 29 COL example VAL AEG (Associated Energy Group) COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 10569.48 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 27450 COL count VAL 12 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 9566267.75 COL count VAL 10 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 23449442 COL count VAL 14 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 293500 COL amount_bc VAL 293500 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 22050 COL count VAL 1 COL example VAL EMS Global Tracking COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 465492.2 COL count VAL 1 COL example VAL VMWare Inc./Itex COL lobby_count VAL 0 COL name VAL VMWARE ITEX COL sources VAL fd	0
+COL amount VAL 115862869.3 COL count VAL 62 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3971.37 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 53100944.12 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 21454.36 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 24547.06 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 1217958 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 2 COL name VAL MITSUBISHI TANABE PHARMA COL sources VAL fd	COL amount VAL 526930 COL count VAL 14 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1170549882 COL count VAL 26 COL lobby_count VAL 4 COL sources VAL fd,on	COL amount VAL 208896.35 COL count VAL 4 COL example VAL WSP E&I COL lobby_count VAL 0 COL name VAL WSP EI COL sources VAL fd	0
+COL amount VAL 62629680 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 25000000 COL amount_bc VAL 25000000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 1588562.69 COL count VAL 8 COL lobby_count VAL 1 COL sources VAL fd,on	COL amount VAL 58457.22 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 797134.48 COL count VAL 2 COL example VAL Krauss Maffei Wegmann COL lobby_count VAL 0 COL name VAL KRAUSS MAFFEI WEGMANN COL sources VAL fd	COL amount VAL 42097.88 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Acklangs Grainger COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 10185 COL count VAL 1 COL example VAL PRXAIR COL lobby_count VAL 0 COL name VAL PRXAIR COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Mac Ewen Petrolium Inc COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 34512.01 COL count VAL 285 COL example VAL World Fuel Service COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL example VAL Hafco (Divisiton of World Fuel) COL lobby_count VAL 0 COL sources VAL fd	COL count VAL 2 COL example VAL Flensburger Fahrzeugbau GmbH COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 8369355.68 COL amount_bc VAL 0 COL count VAL 19 COL example VAL Securekey Technologies Inc. COL lobby_count VAL 28 COL sources VAL bc,fd,on	COL amount VAL 106050 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 245272.05 COL count VAL 21 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 3 COL example VAL StonesWorks Technologies Inc COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 1757775.7 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 3497364 COL count VAL 2 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 0 COL count VAL 1 COL lobby_count VAL 0 COL name VAL RANDSTAD INTERIM RANDSTAD COL sources VAL fd	COL amount VAL 53770000 COL amount_bc VAL 53770000 COL count VAL 1 COL lobby_count VAL 0 COL sources VAL bc	0
+COL amount VAL 453060 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 41595.23 COL count VAL 4 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 16873.74 COL count VAL 1 COL example VAL Unisourse Technologies Inc COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 140327.86 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0
+COL amount VAL 8878719.49 COL count VAL 155 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 0 COL count VAL 0 COL lobby_count VAL 56 COL sources VAL fd,on	0
+COL amount VAL 190780130.5 COL count VAL 421 COL lobby_count VAL 0 COL sources VAL fd	COL amount VAL 16810.81 COL count VAL 7 COL lobby_count VAL 0 COL sources VAL fd	0

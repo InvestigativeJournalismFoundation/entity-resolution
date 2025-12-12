@@ -11,9 +11,34 @@ import argparse
 
 from .dataset import DittoDataset
 from torch.utils import data
-from transformers import AutoModel, AdamW, get_linear_schedule_with_warmup
-from tensorboardX import SummaryWriter
-from apex import amp
+from transformers import AutoModel, get_linear_schedule_with_warmup
+
+# Handle AdamW import - moved to torch.optim in newer transformers versions (4.21.0+)
+# Try torch.optim first (newer versions), then fall back to transformers (older versions)
+try:
+    from torch.optim import AdamW
+except ImportError:
+    try:
+        from transformers import AdamW
+    except ImportError:
+        # Fallback: use torch.optim.Adam with weight decay
+        from torch.optim import Adam
+        AdamW = lambda params, lr, **kwargs: Adam(params, lr=lr, weight_decay=kwargs.get('weight_decay', 0.01))
+
+# Optional dependencies for GPU training
+try:
+    from tensorboardX import SummaryWriter
+    TENSORBOARDX_AVAILABLE = True
+except ImportError:
+    TENSORBOARDX_AVAILABLE = False
+    SummaryWriter = None
+
+try:
+    from apex import amp
+    APEX_AVAILABLE = True
+except ImportError:
+    APEX_AVAILABLE = False
+    amp = None
 
 lm_mp = {'roberta': 'roberta-base',
          'distilbert': 'distilbert-base-uncased'}
@@ -132,7 +157,7 @@ def train_step(train_iter, model, optimizer, scheduler, hp):
 
         loss = criterion(prediction, y.to(model.device))
 
-        if hp.fp16:
+        if hp.fp16 and APEX_AVAILABLE:
             with amp.scale_loss(loss, optimizer) as scaled_loss:
                 scaled_loss.backward()
         else:
@@ -181,18 +206,25 @@ def train(trainset, validset, testset, run_tag, hp):
     model = DittoModel(device=device,
                        lm=hp.lm,
                        alpha_aug=hp.alpha_aug)
-    model = model.cuda()
+    model = model.to(device)  # Use .to() instead of .cuda() for CPU compatibility
     optimizer = AdamW(model.parameters(), lr=hp.lr)
 
-    if hp.fp16:
+    if hp.fp16 and APEX_AVAILABLE:
         model, optimizer = amp.initialize(model, optimizer, opt_level='O2')
+    elif hp.fp16 and not APEX_AVAILABLE:
+        print("Warning: fp16 requested but apex not available. Continuing without fp16.")
+    
     num_steps = (len(trainset) // hp.batch_size) * hp.n_epochs
     scheduler = get_linear_schedule_with_warmup(optimizer,
                                                 num_warmup_steps=0,
                                                 num_training_steps=num_steps)
 
-    # logging with tensorboardX
-    writer = SummaryWriter(log_dir=hp.logdir)
+    # logging with tensorboardX (optional)
+    if TENSORBOARDX_AVAILABLE:
+        writer = SummaryWriter(log_dir=hp.logdir)
+    else:
+        writer = None
+        print("Warning: tensorboardX not available. Skipping logging.")
 
     best_dev_f1 = best_test_f1 = 0.0
     for epoch in range(1, hp.n_epochs+1):
@@ -224,9 +256,11 @@ def train(trainset, validset, testset, run_tag, hp):
 
         print(f"epoch {epoch}: dev_f1={dev_f1}, f1={test_f1}, best_f1={best_test_f1}")
 
-        # logging
-        scalars = {'f1': dev_f1,
-                   't_f1': test_f1}
-        writer.add_scalars(run_tag, scalars, epoch)
+        # logging (if tensorboardX is available)
+        if writer is not None:
+            scalars = {'f1': dev_f1,
+                       't_f1': test_f1}
+            writer.add_scalars(run_tag, scalars, epoch)
 
-    writer.close()
+    if writer is not None:
+        writer.close()

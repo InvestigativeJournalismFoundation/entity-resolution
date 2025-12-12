@@ -5,11 +5,27 @@ import os
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from collections import Counter
-from nltk.corpus import stopwords
 
 from .dataset import get_tokenizer
 
-stopwords = set(stopwords.words('english'))
+# Download NLTK stopwords if not available
+try:
+    from nltk.corpus import stopwords
+    stopwords = set(stopwords.words('english'))
+except LookupError:
+    # If stopwords not found, download them
+    import nltk
+    import warnings
+    warnings.filterwarnings('ignore')
+    try:
+        nltk.download('stopwords', quiet=True)
+        from nltk.corpus import stopwords
+        stopwords = set(stopwords.words('english'))
+    except Exception as e:
+        # Fallback: use a minimal stopword set if download fails
+        print(f"Warning: Could not download NLTK stopwords: {e}")
+        print("Using minimal stopword set instead.")
+        stopwords = {'the', 'a', 'an', 'and', 'or', 'but', 'in', 'on', 'at', 'to', 'for', 'of', 'with', 'by'}
 
 class Summarizer:
     """To summarize a data entry pair into length up to the max sequence length.
@@ -40,7 +56,7 @@ class Summarizer:
                self.config['testset']]
         content = []
         for fn in fns:
-            with open(fn) as fin:
+            with open(fn, encoding='utf-8', errors='ignore') as fin:
                 for line in fin:
                     LL = line.split('\t')
                     if len(LL) > 2:
@@ -129,7 +145,7 @@ class Summarizer:
         out_fn = input_fn + '.su'
         if not os.path.exists(out_fn) or \
            os.stat(out_fn).st_size == 0 or overwrite:
-            with open(out_fn, 'w') as fout:
-                for line in open(input_fn):
+            with open(out_fn, 'w', encoding='utf-8') as fout:
+                for line in open(input_fn, encoding='utf-8', errors='ignore'):
                     fout.write(self.transform(line, max_len=max_len))
         return out_fn
