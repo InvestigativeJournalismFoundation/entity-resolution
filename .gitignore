@@ -16,6 +16,23 @@ checkpoints/
 *.h5
 *.pb
 
+# Ignore data directory
+data/
+
+# (Optional but recommended) ignore large artifacts
+checkpoints/
+output/
+input/
+
+# Python junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+
+
 # Large data files
 data/wdc/**/*.xlarge
 data/wdc/**/*.large

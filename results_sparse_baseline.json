@@ -1,0 +1,14 @@
+{
+  "dataset": "pro_supplier_sparse",
+  "training_samples": 1000,
+  "validation_samples": 500,
+  "test_samples": 500,
+  "match_ratio_train": 0.05,
+  "best_epoch": 2,
+  "best_threshold": 0.4,
+  "test_precision": 0.35714285714285715,
+  "test_recall": 0.16666666666666666,
+  "test_f1": 0.22727272727272727,
+  "test_accuracy": 0.932,
+  "checkpoint_path": "checkpoints/Supplier-Sparse-Baseline"
+}

@@ -1,0 +1,26 @@
+{
+  "strategy": "selective_blocking",
+  "target_match_ratio": 0.5,
+  "training_samples_original": 1000,
+  "training_samples_selective": 100,
+  "match_ratio_original": 0.05,
+  "match_ratio_selective": 0.5,
+  "test_accuracy": 0.852,
+  "test_precision": 0.09259259259259259,
+  "test_recall": 0.16666666666666666,
+  "test_f1": 0.11904761904761904,
+  "optimal_threshold": 0.5,
+  "confusion_matrix": [
+    [
+      421,
+      49
+    ],
+    [
+      25,
+      5
+    ]
+  ],
+  "best_epoch": 0,
+  "best_val_f1": 0.0,
+  "best_test_f1": 0.0
+}

@@ -1,0 +1,33 @@
+{
+  "blocking_method": "hybrid",
+  "blocking_strict": false,
+  "blocking_stats": {
+    "total_pairs": 1000,
+    "blocked_pairs": 610,
+    "passed_pairs": 390,
+    "block_rate": 0.61,
+    "pass_rate": 0.39
+  },
+  "training_samples_original": 1000,
+  "training_samples_blocked": 390,
+  "match_ratio_original": 0.05,
+  "match_ratio_blocked": 0.06666666666666667,
+  "test_accuracy": 0.928,
+  "test_precision": 0.3333333333333333,
+  "test_recall": 0.2,
+  "test_f1": 0.25,
+  "optimal_threshold": 0.8,
+  "confusion_matrix": [
+    [
+      458,
+      12
+    ],
+    [
+      24,
+      6
+    ]
+  ],
+  "best_epoch": 7,
+  "best_val_f1": 0.20512820512820512,
+  "best_test_f1": 0.25
+}

@@ -1,0 +1,42 @@
+{
+  "strategy": "optimal_blocking_with_augmentation",
+  "training_pairs": 200,
+  "match_ratio": 0.25,
+  "match_examples": 50,
+  "no_match_examples": 150,
+  "data_augmentation": "all",
+  "class_balanced_sampling": true,
+  "focal_loss": true,
+  "test_accuracy": 0.292,
+  "test_precision": 0.07142857142857142,
+  "test_recall": 0.9,
+  "test_f1": 0.1323529411764706,
+  "optimal_threshold": 0.47500000000000003,
+  "confusion_matrix": [
+    [
+      119,
+      351
+    ],
+    [
+      3,
+      27
+    ]
+  ],
+  "class_separation": 0.069618821144104,
+  "best_epoch": 9,
+  "calibrated_threshold": 0.6600000000000004,
+  "calibrated_accuracy": 0.932,
+  "calibrated_precision": 0.375,
+  "calibrated_recall": 0.2,
+  "calibrated_f1": 0.2608695652173913,
+  "calibrated_confusion_matrix": [
+    [
+      460,
+      10
+    ],
+    [
+      24,
+      6
+    ]
+  ]
+}
